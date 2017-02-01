@@ -15,8 +15,8 @@ What would a log request look like?
 
 How would this display?
 * log_value
-** 20170131 190856: ID:  descriptor = value
+    * 20170131 190856: ID:  descriptor = value
 * log_string
-** 20170131 190856: ID:  string
+    * 20170131 190856: ID:  string
 * log_array
-** 20170131 190856: ID:  array[0], array[1], array[2], array[3]...
+    * 20170131 190856: ID:  array[0], array[1], array[2], array[3]...
